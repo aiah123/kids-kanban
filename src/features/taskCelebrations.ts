@@ -4,6 +4,7 @@ export const celebrations = [
   ['🕺', 'wiggle'], ['🦊', 'scatter'], ['🦋', 'flutter'], ['🐸', 'hop'],
   ['🐧', 'tumble'], ['🦖', 'shine'], ['🐝', 'bloom'], ['🐆', 'zip'],
   ['🦜', 'glide'], ['🐶', 'drop'], ['🐱', 'pulse'], ['💃', 'disco'],
+  ['smiling-chocolate', 'wiggle'],
 ] as const;
 
 export function randomCelebration() {

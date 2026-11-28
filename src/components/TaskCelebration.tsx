@@ -32,6 +32,10 @@ export function TaskCelebration({ variant }: { variant: number }) {
               <span className="celebration-medal">
                 <span className="celebration-medal-face"><span /></span>
               </span>
+            ) : icon === 'smiling-chocolate' ? (
+              <span className="celebration-chocolate">
+                <span className="celebration-chocolate-smile" />
+              </span>
             ) : icon}
           </span>
         </span>

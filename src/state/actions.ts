@@ -16,6 +16,7 @@ export type Action =
     }
   | { type: 'REMOVE_COLUMN'; boardId: string; columnId: string }
   | { type: 'REORDER_COLUMNS'; boardId: string; columnIds: string[] }
+  | { type: 'RESET_BOARD'; boardId: string }
   | { type: 'MOVE_TASK'; boardId: string; taskId: string; columnId: string }
   | { type: 'REMOVE_TASK'; boardId: string; taskId: string }
   | { type: 'ADD_SPACE'; name: string; color: string }

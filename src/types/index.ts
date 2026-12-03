@@ -5,7 +5,7 @@ export interface Column {
   name: string;
   color: string;
   order: number;
-  role?: 'in-progress' | 'done';
+  role?: 'not-started' | 'in-progress' | 'done';
 }
 
 export interface Icon {

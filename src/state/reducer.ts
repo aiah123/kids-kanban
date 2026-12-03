@@ -95,6 +95,13 @@ export function reducer(state: AppState, action: Action): AppState {
           .filter((c): c is NonNullable<typeof c> => c !== null),
       }));
 
+    case 'RESET_BOARD':
+      return updateBoard(state, action.boardId, (board) => {
+        const start = board.columns.find((column) => getColumnRole(column) === 'not-started');
+        if (!start) return board;
+        return { ...board, tasks: board.tasks.map((task) => ({ ...task, columnId: start.id })) };
+      });
+
     case 'MOVE_TASK':
       return updateBoard(state, action.boardId, (board) => ({
         ...board,

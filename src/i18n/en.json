@@ -65,5 +65,7 @@
   "icon.diaper": "Diaper",
   "icon.washHands": "Wash hands",
   "icon.book": "Open book",
+  "board.reset": "Reset board",
+  "board.confirmReset": "Move all tasks on this board back to Not Started?",
   "board.empty": "No tasks yet. Open Spaces on board to choose a routine."
 }

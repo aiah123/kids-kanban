@@ -6,11 +6,11 @@ See [PLAN.md](./PLAN.md) for the full design and architecture notes.
 
 ## Open on a tablet
 
-Open [kids-kanban.html](./kids-kanban.html) on GitHub and tap **Download raw file**. Open the downloaded file from your device’s Downloads folder in a browser that supports local HTML files. The board and audio work offline.
+Open the [latest release page](https://github.com/aiah123/kids-kanban/releases/latest) and tap **kids-kanban.html** under **Assets**. Open the downloaded file from your device’s Downloads folder in a browser that supports local HTML files. The board and audio work offline.
 
-GitHub Actions builds the standalone HTML for each push to main and pull request. Download the `kids-kanban-html` artifact from the workflow run, or download `kids-kanban.html` directly from the Assets section of a published GitHub release. The HTML checked into the repository is a snapshot.
+GitHub Actions builds the standalone HTML for each push to main and pull request. Download the `kids-kanban-html` artifact from the workflow run, or download `kids-kanban.html` directly from the Assets section of a published GitHub release.
 
-To publish a new version, push a version tag such as `v1.0.1` from the commit you want to release. GitHub Actions creates the release and attaches the HTML. Share the [latest direct download link](https://github.com/aiah123/kids-kanban/releases/latest/download/kids-kanban.html).
+To publish a new version, push a version tag such as `v1.0.1` from the commit you want to release. GitHub Actions creates the release and attaches the HTML. Share the [latest release page](https://github.com/aiah123/kids-kanban/releases/latest).
 
 ## Getting started
 
